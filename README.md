@@ -1,7 +1,7 @@
 <h1>Busyapassword</h1>
 
 <img src="https://github.com/emelyagr/Busyapassword/blob/main/LogoBusyapassword.png" class="center" width="450" height="450"> 
-=^◕⩊◕^= Busyapassword - программа менеджер паролей. 🏦 Банковский уровень шифрования — бесплатно и полностью под вашим контролем.
+=^◕⩊◕^= Busyapassword - программа менеджер паролей. 🏦 Банковский уровень шифрования — бесплатно и полностью под вашим контролем
 
 <h2>Использование</h2>
 
